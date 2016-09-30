@@ -43,7 +43,7 @@ And then execute
   * `spec.summary`
   * `spec.homepage`
 * `/example/css/main.scss` (@import)
-* `_sass/theme-name.scss` (@import)
+* `_sass/my-new-theme.scss` (@import)
 * `/example/Gemfile` (theme name)
 * `/example/_config.yml` (theme name)
 
